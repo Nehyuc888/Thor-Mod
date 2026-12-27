@@ -1,1 +1,0 @@
-{"criteria": {"c": {"trigger": "minecraft:player_killed_entity", "conditions": {"entity": {"type": "thor:thor", "nbt": "{Tags:[\"thor_boss\"]}"}}}}, "rewards": {"function": "thor:muerto"}}
